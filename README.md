@@ -17,7 +17,7 @@ Sistema de agendamento de consultas médicas, construído ao longo do semestre d
 - **Nome:** Marina Bianca Freitas de Sousa
 - **RA:** 925107606
 - **Turma:** Quinta-feira
-- **O que espero aprender:** Tudo que é necessário para desenvolver um site.
+- **O que espero aprender:** Entender um pouco mais sobre o github, além das criações em Front-end e Back-end.
 
 ## Ambiente .NET
 
