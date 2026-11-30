@@ -6,7 +6,7 @@ Sistema de agendamento de consultas médicas, construído ao longo do semestre d
 
 - **Nome completo:** Vinicius Reis de Oliveira
 - **RA:** 925106266
-- **Turma:** quinta
+- **Turma:** Quinta-feira
 - **O que espero aprender:** Quero aprender bastante conteúdo tanto de back-end quanto de front-end e conseguir fazer minha primeira aplicação.
 
 - **Nome completo:** Diego Ferreira Gomes dos Santos
